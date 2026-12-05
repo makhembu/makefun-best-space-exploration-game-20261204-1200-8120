@@ -1,0 +1,8 @@
+node_modules/
+out/
+.env
+wallet.json
+.bounty-rules/
+ENTRY_TITLE.txt
+__pycache__/
+*.pyc
